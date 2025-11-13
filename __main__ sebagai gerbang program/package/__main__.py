@@ -1,0 +1,1 @@
+print("ini adalah __main__ atau program utama dari package")
